@@ -1,0 +1,8 @@
+{
+  "name": "Remix: 99 v3 (BACKUP)",
+  "description": "foi adiciona efeito na solictaao de corrida e o mapa esta livre",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
